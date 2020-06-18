@@ -1,4 +1,5 @@
 **Title : Weather Station**
+
 **Components:**
 * Arduino
 * Temperature and humidity sensor
@@ -10,6 +11,7 @@
 * Connecting wires
 
 **Procedure:**
+
 First we should code the display of LCD and later on connect each sensor separately and check their results. Connect buzzer which will produce noise when humidity more than 50%. Also green led light will be lighten up when the temperature is less than 25C and red led light will be lighten up when temperature is greater than or equal to 25C. After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
 
 after this we have to collect sensor data and check the response in LCD, and should connect this system with wifi module and should check the result in thingspeak, we should give sensor separate field,so we could check the response of each correctly. you can check the output,connections and thingspeak response of these sensors in following images, conclusion
