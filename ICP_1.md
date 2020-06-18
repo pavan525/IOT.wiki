@@ -1,13 +1,13 @@
 The first ICP is about traffic signaling system with predefined time gaps.
 
 **Components:**
-1.3 different LED’s (Red, Yellow, Green)
-2.3 Resistors of same value (680 ohms)
-3.Connecting wires
-4.Breadboard (for circuit connection)
-5.Arduino UNO Board
-6.Connector (to connect from Arduino board to PC)
-7.PC installed with Arduino Software
+* 3 different LED’s (Red, Yellow, Green)
+* 3 Resistors of same value (680 ohms)
+* Connecting wires
+* Breadboard (for circuit connection)
+* Arduino UNO Board
+* Connector (to connect from Arduino board to PC)
+* PC installed with Arduino Software
 
 ![Basic circuit diagram](https://github.com/pavan525/IOT/blob/master/ICP_1/Connection_images/Circuit%20Diagram.PNG)![Connections](https://github.com/pavan525/IOT/blob/master/ICP_1/Connection_images/Circuit%20Connection.jpeg)
 
