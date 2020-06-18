@@ -17,7 +17,9 @@ First we should code the display of LCD and later on connect each sensor separat
 after this we have to collect sensor data and check the response in LCD, and should connect this system with wifi module and should check the result in thingspeak, we should give sensor separate field,so we could check the response of each correctly. you can check the output,connections and thingspeak response of these sensors in following images, conclusion
 
 For this entire system, we should connect buzzer and the buzzer should have different sounds for each sensor and when the level crosses the buzzer should on.This is how we can monitor weather with this weather station system.
+
 **Outputs:**
 
 ![output2](https://github.com/pavan525/IOT/blob/master/ICP_2/Connection_imaes/Image%202.jpeg)
+![connections2](https://github.com/pavan525/IOT/blob/master/ICP_2/Connection_imaes/Image%202.jpeg)
 ![DATA](https://github.com/pavan525/IOT/blob/master/ICP_2/Connection_imaes/thinkspeak%20data.PNG)
